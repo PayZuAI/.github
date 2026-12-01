@@ -34,7 +34,7 @@ https://mcp.payzu.com.br/mcp
 
 **Instalador pro Claude Desktop** (offline/local): baixe o [payzu-mcp-pix.mcpb](https://github.com/PayZuAI/payzu-mcp/releases/latest) e abra o arquivo. o Claude pede só o token.
 
-> Token disponível no dashboard: [PayZu → Credenciais](https://web.payzu.com.br/developers/credentials) ou [Hub → Tokens](https://hub.payzu.com.br/settings/tokens). Guia completo na [documentação](https://docs.payzu.com.br/docs/pix-processamento/mcp).
+> Token disponível no dashboard: [PayZu → Credenciais](https://web.payzu.com.br/developers/credentials) ou [Hub → Tokens](https://hub.payzu.com.br/settings/tokens). Guia completo na [documentação](https://docs.payzu.com.br/docs/comece-aqui/mcp).
 
 ## Contato
 
